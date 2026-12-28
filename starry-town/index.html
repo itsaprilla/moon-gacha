@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>星月扭蛋小镇 · 送星星回家</title>
+<meta name="theme-color" content="#32243c">
+<meta name="description" content="拆开毛毡礼盒，转一转扭蛋机。和草莓兔一起点亮十二颗星，看看小镇最后会变成什么。">
+<meta property="og:title" content="星月扭蛋小镇 · 送星星回家">
+<meta property="og:description" content="点开礼盒，和草莓兔一起收集十二颗星。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%23573668'/%3E%3Cpath d='M50 8L63 36 94 40 71 62 76 92 50 77 24 92 29 62 6 40 37 36Z' fill='%23ffce73'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./src/town.css"></head>
+<body><div id="sky" aria-hidden="true"></div>
+<canvas id="town" aria-label="拉开礼盒，拖动旋转，点机器进入，敲玻璃晃动扭蛋，拧旋钮出蛋，点击打开，再次点击收藏"></canvas>
+<canvas id="meteor" aria-hidden="true"></canvas>
+<div id="tip" hidden aria-hidden="true"></div>
+<script defer src="./vendor/three.min.js"></script>
+<script defer src="./src/config.js"></script>
+<script defer src="./src/scene.js"></script>
+<script defer src="./src/machine.js"></script>
+<script defer src="./src/physics.js"></script>
+<script defer src="./src/gift.js"></script>
+<script defer src="./src/puppets.js"></script>
+<script defer src="./src/collection.js"></script>
+<script defer src="./src/render.js"></script>
+<script defer src="./src/story.js"></script>
+<script defer src="./src/actions.js"></script>
+<script defer src="./src/input.js"></script>
+</body>
+</html>

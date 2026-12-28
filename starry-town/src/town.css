@@ -1,0 +1,15 @@
+*{margin:0}
+body{background:var(--sky-color,#32243c);overflow:hidden}
+canvas,#sky{position:fixed;inset:0;width:100%;height:100%;user-select:none}
+#town{touch-action:none;cursor:grab}
+#town.shooting{cursor:none!important}
+#sky,#meteor{pointer-events:none}
+#sky i{position:absolute;display:block;width:calc(var(--r)*2);height:calc(var(--r)*2);animation:float var(--d) var(--delay) ease-in-out infinite alternate;filter:drop-shadow(0 0 5px #ffb255)}
+#sky i:before{content:"";position:absolute;inset:0;background:#ffda96;clip-path:polygon(50% 0,62% 36%,100% 50%,62% 64%,50% 100%,38% 64%,0 50%,38% 36%)}
+#sky i:nth-child(3n):before{border-radius:50%;clip-path:none;inset:25%}
+@keyframes float{0%{opacity:.18;transform:translate(0,0) scale(.6)}37%{opacity:.84}65%{opacity:.33}100%{opacity:.72;transform:translate(var(--a),var(--b)) scale(1.12) rotate(23deg)}}
+@media(prefers-reduced-motion:reduce){#sky i{animation:none;opacity:.46}}
+body{overscroll-behavior:none;-webkit-touch-callout:none}
+#tip{pointer-events:none;position:fixed;border-radius:50%;width:44px;height:44px;margin:-23px;box-shadow:0 0 10px #ffd073,inset 0 0 8px #ffe1a3;border:1px solid #ffe8b1;animation:signal 2.8s 1s infinite;opacity:0}
+@keyframes signal{0%{opacity:0;transform:scale(.66)}16%{opacity:.83}41%,100%{opacity:0;transform:scale(1.54)}}
+@media(prefers-reduced-motion:reduce){#tip{animation:none}}
